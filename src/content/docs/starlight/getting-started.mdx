@@ -1,0 +1,103 @@
+---
+title: Starlight Guid
+description: A guide to the all possibility thing in starlight.
+
+---
+
+## Alerts
+
+:::note
+This is a standard note.
+:::
+
+:::tip
+Use this for helpful advice!
+:::
+
+:::caution
+Watch out for this specific setting.
+:::
+
+:::danger
+Crucial information that could break things.
+:::
+
+## taps
+
+import { Tabs, TabItem } from "@astrojs/starlight/components";
+
+<Tabs>
+  <TabItem label="NPM">```bash npm install starlight ```</TabItem>
+  <TabItem label="PNPM">```bash pnpm add starlight ```</TabItem>
+</Tabs>
+
+## card
+
+import { Card, CardGrid } from "@astrojs/starlight/components";
+
+<CardGrid>
+  <Card title="Network" icon="laptop">
+    Configure your IP addresses here.
+  </Card>
+  <Card title="Security" icon="lock">
+    Setup your firewall and SSL.
+  </Card>
+</CardGrid>
+
+## steps
+
+import { Steps } from '@astrojs/starlight/components';
+
+<Steps>
+1. **Install the package.**
+    * 1.1. Run `npm install`
+    * 1.b. Verify the `package.json`
+
+2. **Update your config file.** 
+
+3. **Run the development server.**
+</Steps>
+
+
+## TREE stracher
+
+import { FileTree } from '@astrojs/starlight/components';
+
+<FileTree>
+- src/
+  - content/
+    - docs/
+      - guides/
+        - index.md
+      - reference/
+        - api.md
+- astro.config.mjs
+</FileTree>
+
+
+## icon
+
+import { Icon } from '@astrojs/starlight/components';
+
+Click the <Icon name="rocket" color="goldenrod" size="1.5rem" /> to deploy!
+
+
+## badge
+import { Badge } from '@astrojs/starlight/components';
+
+### Advanced API <Badge text="Pro" variant="note" />
+
+<br/>
+
+## collapsible
+<details>
+  <summary>Click to see more</summary>
+  This is hidden content.
+</details>
+
+## code diff
+
+```js title="bash.js"
+console.log("New code"); // ins 
+console.log("Old code"); // del
+```
