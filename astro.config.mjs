@@ -2,6 +2,7 @@
 import { defineConfig } from "astro/config";
 import starlight from "@astrojs/starlight";
 import starlightSidebarTopics from "starlight-sidebar-topics";
+import starlightThemeRapide from "starlight-theme-rapide";
 
 export default defineConfig({
   integrations: [
@@ -15,38 +16,34 @@ export default defineConfig({
         },
       ],
       components: {
-        // Point to the local file you just created
         Sidebar: "./src/components/Sidebar.astro",
       },
       plugins: [
+        starlightThemeRapide(),
         starlightSidebarTopics([
           {
-            label: "Guides",
-            // Add trailing slashes to your links
-            link: "/guides/example/",
-            icon: "laptop",
+            label: "Starlight Docs",
+            // This matches src/content/docs/starlight/getting-started.mdx
+            link: "/starlight/getting-started/",
+            icon: "star",
             items: [
-              // This automatically grabs everything in src/content/docs/guides/
               {
-                label: "All Guides",
-                autogenerate: { directory: "guides" },
-              },
-              // If you want ONLY the extraGuids folder to appear as its own group:
-              {
-                label: "Extra Guides Only",
-                autogenerate: { directory: "extraGuids" },
+                label: "Getting Started",
+                // NO trailing slash here
+                autogenerate: { directory: "starlight" },
               },
             ],
           },
           {
-            label: "Reference",
-            link: "/reference/example/",
-            icon: "books",
+            label: "Computer Networking",
+            // This matches src/content/docs/computer-networking/basic/concepts.mdx
+            link: "/computer-networking/basic/concepts/",
+            icon: "laptop",
             items: [
-              // This automatically grabs everything in src/content/docs/reference/
               {
-                label: "All References",
-                autogenerate: { directory: "reference" },
+                label: "Networking Basics",
+                // NO trailing slash here
+                autogenerate: { directory: "computer-networking/basic" },
               },
             ],
           },
