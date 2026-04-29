@@ -3,9 +3,10 @@ title: "Computer Networking Concepts"
 description: "An introduction to the fundamental concepts of computer networking."
 ---
 
- 
+import { Steps } from "@astrojs/starlight/components";
 
-### Computer Network definition
+## Computer Network definition
+
 > **Computer network** is a collection of interconnected devices that communicate with each other to exchange data and resources.
 
     - **Nodes**: physical devices such as `computers`, `mobiles`, or `printers`
@@ -13,6 +14,47 @@ description: "An introduction to the fundamental concepts of computer networking
     - **Switches**: devices that connect users devices within a single network
     - **Transmission media**: physical or wireless channels through which data is transmitted
 
+## Types of Computer Network Architecture
 
-### Types of Computer Network Architecture
 1. **Client-Server Architecture**: `Clients` send requests for resources or services, and `servers` process these requests, returning the required responses.
+
+2. **Peer-to-peer(P2P)**: Any node in the structure acts as `client` and `server`. So every node plays equals role, this makes the data well shared across the nodes.
+
+## Client-Server Architecture
+
+This architecture is commonly classified `how` many layers handles `presentation`, `logic`, and `data`.
+
+    1. **2-Tier Architecture**: Client communicate directly to the server(which do both processing and storage data).
+        - **Client layer**: handles user interface and may preform some processing before sending request.
+
+        - **Server layer**: process client request and manage the dataBase.
+
+        **This best for small application with limited user connecting at same time (hard to scale)**
+
+
+    2. **3-Tier Architecture**: The system divided to 3 layers to improve performance, security, and scalability.
+        - **Presentation layer(Client)**: Displays information to the user and collects user input.
+
+        - **Application layer (business logic)**: It processes the user’s input, applies business rules, and performs calculations.
+
+        - **Data layer (database server)**: Stores and retrieves information
+
+        **Widely used in web applications and enterprise systems due to its flexibility and easier maintenance. and it have it advantages and limitations**
+
+## Peer-to-peer(P2P)
+
+Simple network of computers, each share part of the file shared.
+
+### Types of P2P Networks:
+
+    1. **Unstructured P2P Networks**: Each device is able to make an `equal contribution`. This easy to build as devices can be connected randomly in the network, but being unstructured, it becomes difficult to find content. computer has to ask its neighbors, who then ask their neighbors, and so on. This is called `flooding`.
+
+    2. **Structured P2P Networks**: Designed using software that creates a `virtual layer` in order to put the nodes in a specific structure. These are not easy to set up but can give easy access to users to the content.`(Distributed Hash Table (DHT) )`
+
+    3. **Hybrid P2P Networks**: It combines the features of both P2P networks and client-server architecture.`Supernodes` act like local librarians—they keep track of what all the smaller nodes nearby are carrying.
+
+
+## Network Devices
+> Physical appliances required for communication and interaction between computers on a computer network
+
+    1. **Layer 1 Devices: Physical Layer**: Devices deal with raw electrical or optical signals (bits).
